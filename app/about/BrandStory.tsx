@@ -1,7 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import { Award, Users, Target } from 'lucide-react'
-
+import Link from 'next/link'
 function BrandStory() {
   const stats = [
     {
@@ -146,9 +146,11 @@ function BrandStory() {
                 transition={{ delay: 0.7 }}
                 className="pt-4"
               >
+                <Link href="/products">
                 <button className="bg-pink-500 hover:bg-pink-600 text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
                   Discover Our Products
                 </button>
+                </Link>
               </motion.div>
             </motion.div>
           </div>
